@@ -1,0 +1,31 @@
+/* 1. Define o fundo "externo" (o que fica fora do app) */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Um fundo cinza claro para a área "fora" do celular */
+  background-color: #f0f2f5; 
+}
+
+
+/* 2. Define o "aparelho celular" (o #root) */
+#root {
+  /* Define a largura máxima, como a de um celular */
+  max-width: 430px; 
+
+  /* Garante que ele ocupe 100% da altura da tela */
+  min-height: 100vh;
+
+  /* Centraliza o "celular" na tela do seu computador */
+  margin: 0 auto; 
+
+  /* Uma sombra legal para destacar */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  /* O fundo padrão do "app" (a tela do celular) será branco */
+  background-color: #ffffff;
+}
